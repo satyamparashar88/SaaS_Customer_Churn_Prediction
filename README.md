@@ -1,3 +1,6 @@
+
+[🚀 Live Demo](https://saascustomerchurnprediction-start.streamlit.app/)
+
 # SaaS Customer Churn Prediction System
 
 An end-to-end machine learning project that predicts whether a SaaS customer is likely to leave a subscription-based service. The project focuses on understanding customer behaviour, identifying possible churn patterns, and explaining model predictions rather than simply generating a churn label.
